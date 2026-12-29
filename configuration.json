@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "services": {
     "externalWeatherEnabled": true,
     "openMeteoForecastEnabled": true,
@@ -22,10 +22,10 @@
     }
   },
   "announcement": {
-    "id": "announcement-001",
-    "enabled": false,
+    "id": "ED839A50-9ADF-470A-9103-38AF5D9E268B",
+    "enabled": true,
     "title": "Information von WindNSurf",
-    "message": "",
+    "message": "Das ist eine einmaliger Hinweis!",
     "showOnce": true,
     "validUntil": null
   },
