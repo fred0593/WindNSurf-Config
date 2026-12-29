@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "services": {
     "externalWeatherEnabled": true,
     "openMeteoForecastEnabled": true,
@@ -22,10 +22,10 @@
     }
   },
   "announcement": {
-    "id": "announcement-001",
-    "enabled": false,
+    "id": "0B48B88D-02CF-4F8F-A9E4-97FC2F9AC605",
+    "enabled": true,
     "title": "Information von WindNSurf",
-    "message": "",
+    "message": "Die Fernsteuerung von WindNSurf funktioniert erfolgreich.",
     "showOnce": true,
     "validUntil": null
   },
