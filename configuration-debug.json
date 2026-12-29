@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "services": {
+    "externalWeatherEnabled": true,
+    "openMeteoForecastEnabled": true,
+    "openMeteoMarineEnabled": true,
+    "rijkswaterstaatEnabled": true
+  },
+  "limits": {
+    "openMeteo": {
+      "minute": 30,
+      "hour": 100,
+      "day": 150,
+      "month": 3000
+    },
+    "rijkswaterstaat": {
+      "minute": 10,
+      "hour": 30,
+      "day": 50,
+      "month": 1000
+    }
+  },
+  "announcement": {
+    "id": "announcement-001",
+    "enabled": false,
+    "title": "Information von WindNSurf",
+    "message": "",
+    "showOnce": true,
+    "validUntil": null
+  },
+  "maintenance": {
+    "enabled": false,
+    "title": "Wetterdienste vorübergehend nicht verfügbar",
+    "message": "",
+    "validUntil": null
+  }
+}
