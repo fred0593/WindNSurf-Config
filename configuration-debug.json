@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
+  "revision": 11,
   "services": {
     "externalWeatherEnabled": true,
     "openMeteoForecastEnabled": true,
@@ -11,7 +11,7 @@
     "openMeteo": {
       "minute": 30,
       "hour": 100,
-      "day": 0,
+      "day": 150,
       "month": 3000
     },
     "rijkswaterstaat": {
