@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "services": {
-    "externalWeatherEnabled": false,
+    "externalWeatherEnabled": true,
     "openMeteoForecastEnabled": true,
     "openMeteoMarineEnabled": true,
     "rijkswaterstaatEnabled": true
