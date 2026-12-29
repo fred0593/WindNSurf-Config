@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "services": {
     "externalWeatherEnabled": true,
     "openMeteoForecastEnabled": true,
@@ -33,6 +33,6 @@
     "enabled": true,
     "title": "Wartungsarbeiten",
     "message": "Wir aktualisieren momentan unsere Wetterdienste.",
-    "validUntil": "2026-12-29T15:30:37.180Z"
+    "validUntil": "2026-12-29T15:10:37.179Z"
   }
 }
