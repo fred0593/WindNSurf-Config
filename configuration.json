@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "services": {
-    "externalWeatherEnabled": true,
+    "externalWeatherEnabled": false,
     "openMeteoForecastEnabled": true,
     "openMeteoMarineEnabled": true,
     "rijkswaterstaatEnabled": true
@@ -23,9 +23,9 @@
   },
   "announcement": {
     "id": "ED839A50-9ADF-470A-9103-38AF5D9E268B",
-    "enabled": true,
+    "enabled": false,
     "title": "Information von WindNSurf",
-    "message": "Das ist eine einmaliger Hinweis!",
+    "message": "",
     "showOnce": true,
     "validUntil": null
   },
